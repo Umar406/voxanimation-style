@@ -98,6 +98,6 @@ npx remotion render src/demo.ts VoxTest out/atlas.mp4    # or WallDemo, DeskDemo
 
 ## Credits and licence
 
-MIT, made by [Think with MR](https://www.youtube.com/@ThinkwithMRG). Map data: Natural Earth. Voice: Kokoro-82M. Word timing: faster-whisper. Fonts: Google Fonts. Remotion has [its own licence](https://www.remotion.dev/docs/license): free for individuals and small teams, paid for larger companies. "Vox-style" describes the look only: this project is not affiliated with or endorsed by Vox Media.
+MIT, made by [Meta Sync Technologies]. Map data: Natural Earth. Voice: Kokoro-82M. Word timing: faster-whisper. Fonts: Google Fonts. Remotion has [its own licence](https://www.remotion.dev/docs/license): free for individuals and small teams, paid for larger companies. "Vox-style" describes the look only: this project is not affiliated with or endorsed by Vox Media.
 
 Demo images were generated with Google Gemini.
